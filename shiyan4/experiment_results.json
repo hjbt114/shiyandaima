@@ -1,0 +1,20 @@
+[
+  {
+    "model_type": "transformer",
+    "pos_encoding": "sinusoidal",
+    "tokenizer_type": "bpe",
+    "parameters": 44409008,
+    "training_stats": {
+      "training_time": 6.474115371704102,
+      "final_loss": 0.46284952759742737,
+      "epoch_stats": [
+        {
+          "epoch": 1,
+          "train_loss": 0.9469317030906678,
+          "val_loss": 0.46284952759742737
+        }
+      ]
+    },
+    "name": "Original Transformer"
+  }
+]
